@@ -1,4 +1,4 @@
-module github.com/0magnet/cx-sound
+module github.com/skycoin/cx-sound
 
 go 1.27.5
 
