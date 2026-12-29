@@ -52,3 +52,7 @@ process play at the same time, and one that ends stops only its own sound.
 
 `go test ./...` checks the note parser and runs `testdata/sound.cx` through
 a cx with the library. The Web Audio output is checked by hand in a page.
+
+## Licence
+
+[BSD-1-Clause](LICENSE).
