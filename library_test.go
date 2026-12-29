@@ -5,8 +5,8 @@ import (
 	"sync"
 	"testing"
 
-	cx "github.com/skycoin/skycoin-cx/t11-cx-command-cx"
 	"github.com/skycoin/skycoin-cx/t4-cx-runtime-extension"
+	cx "github.com/skycoin/skycoin-cx/t8-cx-command-cx"
 )
 
 // testdata/sound.cx starts and stops a loop and plays a tone through a cx

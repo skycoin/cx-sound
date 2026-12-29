@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	cx "github.com/skycoin/skycoin-cx/t11-cx-command-cx"
 	"github.com/skycoin/skycoin-cx/t3-cx-core-ast"
 	"github.com/skycoin/skycoin-cx/t4-cx-runtime-extension"
+	cx "github.com/skycoin/skycoin-cx/t8-cx-command-cx"
 )
 
 const programsConcurrentDeadline = 20 * time.Second
